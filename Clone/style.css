@@ -34,7 +34,7 @@ main nav {
   padding: 1.5rem;
   position: fixed;
   background-color: #fff;
-  z-index: 100;
+  z-index: 200;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 main nav img {
